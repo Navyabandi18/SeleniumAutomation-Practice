@@ -24,3 +24,4 @@ while learning Selenium Automation Testing.
 - Maven
 - Git and GitHubgit
 - Testing Jenkins GitHub Webhook
+git is working currently
